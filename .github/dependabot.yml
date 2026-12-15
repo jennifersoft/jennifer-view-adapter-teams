@@ -1,0 +1,16 @@
+version: 2
+
+registries:
+  jennifersoft:
+    type: maven-repository
+    url: https://maven.jennifersoft.com/nexus/content/groups/public
+
+updates:
+  - package-ecosystem: maven
+    directory: "/"
+    registries:
+      - jennifersoft
+    schedule:
+      interval: weekly
+    # Keep security updates enabled without opening routine version update PRs.
+    open-pull-requests-limit: 0
